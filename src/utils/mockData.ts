@@ -1,0 +1,81 @@
+export const STATES = [
+  { code: 'AN', name: 'Andaman and Nicobar Islands', districts: ['Nicobar', 'North and Middle Andaman', 'South Andaman'] },
+  { code: 'AP', name: 'Andhra Pradesh', districts: ['Visakhapatnam', 'Vijayawada', 'Guntur'] },
+  { code: 'AR', name: 'Arunachal Pradesh', districts: ['Itanagar Capital Complex', 'Tawang', 'Papum Pare'] },
+  { code: 'AS', name: 'Assam', districts: ['Guwahati', 'Dibrugarh', 'Jorhat'] },
+  { code: 'BR', name: 'Bihar', districts: ['Patna', 'Gaya', 'Muzaffarpur'] },
+  { code: 'CH', name: 'Chandigarh', districts: ['Chandigarh'] },
+  { code: 'CT', name: 'Chhattisgarh', districts: ['Raipur', 'Bilaspur', 'Durg'] },
+  { code: 'DH', name: 'Dadra and Nagar Haveli and Daman and Diu', districts: ['Dadra and Nagar Haveli', 'Daman', 'Diu'] },
+  { code: 'GJ', name: 'Gujarat', districts: ['Ahmedabad', 'Surat', 'Vadodara', 'Rajkot'] },
+  { code: 'GA', name: 'Goa', districts: ['North Goa', 'South Goa'] },
+  { code: 'HR', name: 'Haryana', districts: ['Gurugram', 'Faridabad', 'Hisar'] },
+  { code: 'HP', name: 'Himachal Pradesh', districts: ['Shimla', 'Kangra', 'Mandi'] },
+  { code: 'JK', name: 'Jammu and Kashmir', districts: ['Jammu', 'Srinagar', 'Anantnag'] },
+  { code: 'JH', name: 'Jharkhand', districts: ['Ranchi', 'Dhanbad', 'East Singhbhum'] },
+  { code: 'KA', name: 'Karnataka', districts: ['Bengaluru Urban', 'Mysuru', 'Belagavi'] },
+  { code: 'KL', name: 'Kerala', districts: ['Thiruvananthapuram', 'Ernakulam', 'Kozhikode'] },
+  { code: 'LA', name: 'Ladakh', districts: ['Kargil', 'Leh'] },
+  { code: 'LD', name: 'Lakshadweep', districts: ['Lakshadweep'] },
+  { code: 'MP', name: 'Madhya Pradesh', districts: ['Bhopal', 'Indore', 'Jabalpur'] },
+  { code: 'MH', name: 'Maharashtra', districts: ['Mumbai', 'Pune', 'Nagpur', 'Nashik'] },
+  { code: 'MN', name: 'Manipur', districts: ['Imphal East', 'Imphal West', 'Churachandpur'] },
+  { code: 'ML', name: 'Meghalaya', districts: ['East Khasi Hills', 'West Garo Hills', 'Ri Bhoi'] },
+  { code: 'MZ', name: 'Mizoram', districts: ['Aizawl', 'Lunglei', 'Champhai'] },
+  { code: 'NL', name: 'Nagaland', districts: ['Kohima', 'Dimapur', 'Mokokchung'] },
+  { code: 'OD', name: 'Odisha', districts: ['Bhubaneswar', 'Cuttack', 'Puri'] },
+  { code: 'PY', name: 'Puducherry', districts: ['Puducherry', 'Karaikal', 'Mahe'] },
+  { code: 'PB', name: 'Punjab', districts: ['Ludhiana', 'Amritsar', 'Jalandhar'] },
+  { code: 'RJ', name: 'Rajasthan', districts: ['Jaipur', 'Jodhpur', 'Udaipur'] },
+  { code: 'SK', name: 'Sikkim', districts: ['Gangtok', 'Namchi', 'Gyalshing'] },
+  { code: 'UP', name: 'Uttar Pradesh', districts: ['Lucknow', 'Kanpur', 'Varanasi', 'Prayagraj'] },
+  { code: 'DL', name: 'Delhi', districts: ['Central Delhi', 'New Delhi', 'South Delhi'] },
+  { code: 'TN', name: 'Tamil Nadu', districts: ['Chennai', 'Coimbatore', 'Madurai'] },
+  { code: 'TS', name: 'Telangana', districts: ['Hyderabad', 'Warangal', 'Nizamabad'] },
+  { code: 'TR', name: 'Tripura', districts: ['West Tripura', 'Gomati', 'North Tripura'] },
+  { code: 'UK', name: 'Uttarakhand', districts: ['Dehradun', 'Haridwar', 'Nainital'] },
+  { code: 'WB', name: 'West Bengal', districts: ['Kolkata', 'Howrah', 'Darjeeling'] }
+];
+
+export const SCHEMES = [
+  { id: 'pm-sym', name: 'PM-SYM pension', category: 'Pension & insurance', benefit: 'Pension support after 60', eligibility: 'Unorganised worker, age 18-40, low monthly income' },
+  { id: 'apj', name: 'Atal Pension Yojana', category: 'Pension & insurance', benefit: 'Contributory pension guidance', eligibility: 'Eligibility is verified by the official scheme' },
+  { id: 'pmjjby', name: 'PMJJBY', category: 'Pension & insurance', benefit: 'Life-insurance guidance', eligibility: 'Eligibility is verified by the official scheme' },
+  { id: 'pmsby', name: 'PMSBY', category: 'Pension & insurance', benefit: 'Accident-insurance guidance', eligibility: 'Eligibility is verified by the official scheme' },
+  { id: 'ayushman', name: 'Ayushman Bharat', category: 'Health & welfare', benefit: 'Health cover guidance', eligibility: 'Family eligibility depends on official records' },
+  { id: 'pmmvy', name: 'PMMVY', category: 'Health & welfare', benefit: 'Maternity benefit guidance', eligibility: 'Eligibility is verified by the official scheme' },
+  { id: 'pmay', name: 'PMAY-G', category: 'Housing & others', benefit: 'Rural housing guidance', eligibility: 'Eligibility is verified by the official scheme' },
+  { id: 'scholarship', name: 'Education support', category: 'Housing & others', benefit: 'Scholarship information for children', eligibility: 'Eligibility is verified by the official scheme' },
+  { id: 'skill', name: 'Skill India', category: 'Employment & skill', benefit: 'Training paths by occupation', eligibility: 'Open learning and skilling support' },
+  { id: 'pmkvy', name: 'PMKVY', category: 'Employment & skill', benefit: 'Skills certification guidance', eligibility: 'Eligibility is verified by the official scheme' },
+  { id: 'mgnrega', name: 'MGNREGA convergence', category: 'Employment & skill', benefit: 'Rural employment guidance', eligibility: 'Eligibility is verified by the official scheme' },
+  { id: 'ncs', name: 'National Career Service', category: 'Employment & skill', benefit: 'Job matching support', eligibility: 'Workers looking for job opportunities' }
+];
+
+export const SERVICES = [
+  ['register', 'Register on ShramSetu', '3 step guided mock registration'],
+  ['card', 'Download e-Card', 'Instant demo card after registration'],
+  ['occupation', 'Update occupation', 'Keep work details current'],
+  ['gig', 'Platform worker', 'Support for delivery, cab and gig work'],
+  ['schemes', 'Find schemes', 'Plain-language eligibility'],
+  ['csc', 'Find CSC help', 'Assisted registration near you'],
+  ['jobs', 'Looking for job', 'National Career Service demo'],
+  ['training', 'Looking for training', 'Skill India demo']
+] as const;
+
+export const TEST_USER = {
+  aadhaar: '123456789012',
+  name: 'Raju Kumar',
+  hindiName: 'राजू कुमार',
+  dob: '1992-05-10',
+  gender: 'male',
+  state: 'HR',
+  district: 'Gurugram',
+  mobile: '9876543210',
+  email: 'raju.demo@example.com',
+  address1: 'Worker housing colony',
+  address2: 'Near construction site',
+  pincode: '122001',
+  occupation: 'Construction labourer',
+  monthlyIncome: '12000'
+} as const;
